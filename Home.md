@@ -1,4 +1,4 @@
-Welcome to the RMIT-intro2IT-A1 wiki!
+Welcome to my RMIT-intro2IT-A1 intro page!
 
 A little about me to start. I'm 25 living in Queensland, away from home and the dream to be a big grown up living in my own house was a brilliant scam, because life is so much harder as an adult. Apparently there is such thing as too much cake! (I digress) I was born and raised in Australia, moving between Queensland and New South Wales until I took two years to volunteer as a missionary for my church in Scotland and Ireland which now holds a dear place in my heart.
 
