@@ -2,7 +2,7 @@ Welcome to my RMIT-intro2IT-A1 intro page!
 
 A little about me to start. I'm 25 living in Queensland, away from home and the dream to be a big grown up living in my own house was a brilliant scam, because life is so much harder as an adult. Apparently there is such thing as too much cake! (I digress) I was born and raised in Australia, moving between Queensland and New South Wales until I took two years to volunteer as a missionary for my church in Scotland and Ireland which now holds a dear place in my heart.
 
-My Dad worked for an internationally known IT company my whole childhood so I cant really remember a time when we werent using technology, but because it was what my dad did I didnt think it would be cool to also go into that field so I tried art instead in high school. Long story short, I was failing art so I changed to IT and everything just made sense so I succumbed and realised my future will be in IT.
+My Dad worked for an internationally known IT company my whole childhood so I cant really remember a time when we weren't using technology, but because it was what my dad did I didnt think it would be cool to also go into that field so I tried art instead in high school. Long story short, I was failing art so I changed to IT and everything just made sense so I succumbed and realised my future will be in IT.
 
 I have been working for an ecommerce agency (www.neocreative.com) for three years doing module development primarily in PHP.
 
