@@ -6,7 +6,7 @@ My Dad worked for an internationally known IT company my whole childhood so I ca
 
 <img src="http://www.neoegm.com/wp-content/uploads/2009/08/Pinball_Cracker_Game.png"
      alt="Pinball Windows 95"
-     style="float: left; margin-right: 10px;" /><p style="float:right">
+     style="float: left; margin-right: 10px; width: 50%" /><p style="float:right">
 I remember spending way too much time playing this pinball game because someone was using the phone so we couldn't ALSO be on the internet. Good ol' dial up.</p>
 
 I have been working for an e-commerce agency (www.neocreative.com) for three years doing module development primarily in PHP.
