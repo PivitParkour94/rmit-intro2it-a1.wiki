@@ -8,6 +8,7 @@ I have been working for an e-commerce agency (www.neocreative.com) for three yea
 
 The reason I'm studying now is because I want to increase my skills and I have a keen interest (very little experience... yet) in Information Security and how Cyber Security works.
 
-I found this job listing 
+I found this job listing on seek for an intermediate penetration tester.
+
 https://www.seek.com.au/job/40557657
 
