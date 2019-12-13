@@ -5,7 +5,7 @@ A little about me to start. I'm Nathaniel, student ID s3829502, (email: s3829502
 My Dad worked for an internationally known IT company my whole childhood so I cant really remember a time when we weren't using technology, but because it was what my dad did I didn't think it would be cool to also go into that field so I tried art instead in high school. Long story short, I was failing art so I changed to IT and everything just made sense so I succumbed and realised my future would be in IT.
 
 <div>
-(Pinball Windows 95)[http://www.neoegm.com/wp-content/uploads/2009/08/Pinball_Cracker_Game.png]
+![Pinball Windows 95](http://www.neoegm.com/wp-content/uploads/2009/08/Pinball_Cracker_Game.png)
 <i style="font-size: 10pt;">I remember spending way too much time playing this pinball game because someone was using the phone so we couldn't ALSO be on the internet. Good ol' dial up.</i>
 </div>
 
